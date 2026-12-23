@@ -32,6 +32,9 @@ Here are some ideas to get you started:
 <br>
 
 ## :hammer: Projects
+- **Flank** — A native macOS menu bar utility built with SwiftUI and AppKit. Flank adds customizable left and right edge docks across multi-monitor setups, mirrors pinned and running macOS apps, supports auto-hide or fixed modes, and requires no private APIs or Accessibility permissions.<br>
+[Flank repo](https://github.com/m2lovric/Flank)
+  
 - **Issue tracker** : The "Issue Tracker" project is a web application designed for managing and tracking tasks within a team. The goal of the project is to integrate both backend and frontend development skills.<br>
 [Frontend repo](https://github.com/m2lovric/issue-tracker-test)<br>
 [Backend repo](https://github.com/m2lovric/issue-tracker-test-api)
